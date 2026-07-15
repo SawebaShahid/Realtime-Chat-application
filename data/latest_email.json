@@ -1,0 +1,7 @@
+{
+  "email": "nimrah.shahid@tuf.edu.pk",
+  "name": "Nimz11",
+  "token": "bf2a2ae16deda47025f66036e302d275ae9ed0b5921f842049b46db83f2f553d",
+  "verificationLink": "http://localhost:3000/api/auth/verify-email?token=bf2a2ae16deda47025f66036e302d275ae9ed0b5921f842049b46db83f2f553d",
+  "sentAt": "2026-07-15T03:56:48.156Z"
+}

@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "1pih2d6r4yq",
+      "isOnline": true,
+      "lastSeen": "2026-07-14T18:27:23.247Z",
+      "avatar": "https://lh3.googleusercontent.com/a/ACg8ocL2a_OGgM-MtA8Zg9t5Jn9qmlpxW1m32pVGdHtI0gIxDd5nxg=s96-c",
+      "isVerified": true,
+      "verificationToken": "",
+      "name": "Nimrah Shahid",
+      "username": "nimrahshahid744",
+      "email": "nimrahshahid744@gmail.com",
+      "password": ""
+    }
+  ],
+  "messages": [],
+  "groups": []
+}

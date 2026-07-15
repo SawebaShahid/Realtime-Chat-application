@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time Chat Workspace",
+  "description": "A professional real-time chat and collaborative workspace featuring private messaging, group channels, user search, and typing indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
